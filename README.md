@@ -872,7 +872,6 @@ The application uses standard web technologies and does not require a custom app
 | [index.html](./index.html) | Patient interface, authorization completion, FHIR retrieval, summary generation and sharing |
 | [launch.html](./launch.html) | SMART launch configuration and authorization initiation |
 | [health.html](./health.html) | Static hosting health check |
-| [DEMO.md](./DEMO.md) | Development testing and demonstration notes |
 | `.nojekyll` | GitHub Pages static file configuration |
 | `README.md` | Application documentation and credential requirements |
 
